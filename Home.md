@@ -1,1 +1,1 @@
-![YAJUSHVY.png](https://user-images.githubusercontent.com/35025375/34482849-ad2927a2-efe0-11e7-9cf1-231e5737da49.PNG)
+![yajushvy.png](https://user-images.githubusercontent.com/35025375/34508776-4043ffb6-f069-11e7-96c6-ed61c71b8dab.PNG)
